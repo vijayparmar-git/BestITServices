@@ -1,0 +1,145 @@
+# Best IT Services
+
+> Best IT Services is owned and managed by Tech and Support. Jodhpur-focused B2B IT support and enquiries; Tech and Support handles service delivery, contracts and invoices. Local onsite by agreement; remote services across India.
+
+Contact: info@techandsupport.com | +91 97722 22016
+Office: Adarsh Nagar, Jodhpur, Rajasthan 342005, India
+Professional IT industry experience: 18+ years (not company age).
+Google Maps (shared Tech and Support office): https://www.google.com/maps/search/?api=1&query=Tech+and+Support%2C+Adarsh+Nagar%2C+Jodhpur%2C+Rajasthan+342005%2C+India&query_place_id=ChIJu4EHBACLQTkRVqP86vByzGc
+
+Business hours: Monday–Saturday, 09:00–18:00 IST. Local physical presence in Jodhpur; onsite service by agreement and remote support across India.
+
+## Pages
+- [Home](https://bestitservices.in/)
+- [Services](https://bestitservices.in/services)
+- [Industries](https://bestitservices.in/industries)
+- [About](https://bestitservices.in/about)
+- [Insights](https://bestitservices.in/insights)
+- [Contact](https://bestitservices.in/contact)
+- [Privacy](https://bestitservices.in/privacy)
+- [Terms](https://bestitservices.in/terms)
+- [IT AMC Services](https://bestitservices.in/it-amc)
+- [Managed IT & Helpdesk](https://bestitservices.in/managed-it-support)
+- [IT Infrastructure](https://bestitservices.in/it-infrastructure)
+- [Network & Firewall](https://bestitservices.in/network-security)
+- [Cybersecurity](https://bestitservices.in/cybersecurity)
+- [Email Services](https://bestitservices.in/email-services)
+- [Cloud & Hybrid IT](https://bestitservices.in/cloud)
+- [Identity & Access](https://bestitservices.in/identity-access)
+- [Backup & Recovery](https://bestitservices.in/backup-recovery)
+- [AI & Automation](https://bestitservices.in/ai-automation)
+- [Web & Digital](https://bestitservices.in/web-digital)
+- [IT Audit & Compliance](https://bestitservices.in/it-audit-compliance)
+
+## Service scope
+
+### IT AMC Services
+An IT annual maintenance contract (AMC) gives your business a defined, recurring support arrangement rather than waiting for a breakdown. Best IT Services, powered by Tech and Support, helps Jodhpur businesses maintain computers, servers, Wi-Fi, firewalls and core applications under an agreed scope.
+Scope: Asset discovery and baseline health review; Remote helpdesk and incident escalation; Scheduled preventive maintenance and approved updates; Onsite visits as specified in the contract; Monthly service summary and improvement recommendations.
+Exclusions: Hardware replacements, spare parts, subscriptions, major migrations and out-of-hours response are excluded unless itemised in the agreement.
+Delivery: Remote first for routine issues; scheduled onsite support in Jodhpur and field attendance elsewhere by agreement.
+
+### Managed IT & Helpdesk
+Managed IT is an ongoing operating model for business technology. Rather than a break-fix arrangement, our team can handle user tickets, endpoint health, administration, maintenance and recurring reviews so your staff can focus on business operations.
+Scope: Service desk with ticket ownership; Endpoint and server monitoring within scope; Patch and configuration coordination; User onboarding and offboarding support; Incident trend review and operational reporting.
+Exclusions: New system purchases, major change projects, licensing and 24-hour staffing are separate unless contracted.
+Delivery: Remote helpdesk with planned and contracted local field support.
+
+### IT Infrastructure
+Reliable infrastructure is the foundation of business applications, identity, file sharing and operations. We assess workload and capacity, then design server, storage, virtualization and endpoint solutions suited to the business rather than overbuying equipment.
+Scope: Infrastructure and capacity assessment; Server, storage and virtualization architecture; Active Directory, DNS and core services deployment; Migration planning with rollback and validation; Documentation, monitoring and handover.
+Exclusions: Licences, hardware, cabling and migration windows are agreed separately; no downtime guarantee is implied.
+Delivery: Remote design and planning; onsite installation by project arrangement.
+
+### Network & Firewall
+A business network should support productive work without exposing critical systems unnecessarily. We design wired and wireless connectivity, segment business devices, manage firewall policies and help address recurring network faults.
+Scope: Site survey and network inventory; LAN/WAN, VLAN, Wi-Fi and switching design; Firewall, VPN and internet failover configuration; Secure segmentation and access controls; Testing, monitoring and documentation.
+Exclusions: ISP charges, hardware, electrical and civil work, cabling materials and subscriptions are quoted separately.
+Delivery: Remote assessment supplemented by surveyed or scheduled onsite work.
+
+### Cybersecurity
+Cybersecurity is a combination of access control, endpoint protection, network security, monitoring and recovery readiness. We review business risk, prioritise practical improvements and can coordinate specialised services through Tech and Support.
+Scope: Authorized risk and configuration assessment; Endpoint, identity and email security review; Network and firewall hardening recommendations; Vulnerability management and scoped remediation; Incident readiness and security reporting options.
+Exclusions: Penetration tests require written authorization and defined scope. Monitoring, MDR and SOC coverage require separate agreed services. No protection guarantee.
+Delivery: Remote review and implementation, onsite assessment if agreed. Specialist capabilities: security.techandsupport.com.
+
+### Business Email Services
+Business email services help organisations maintain reliable, secure communication. Tech and Support assesses, implements and manages Microsoft 365 (Exchange Online), Google Workspace (Gmail), Zoho Mail and suitable AWS email solutions such as Amazon SES, based on business requirements, licensing and agreed scope.
+Scope: Email platform, domain and licensing review; Mailbox, group and provider-specific collaboration administration; User onboarding, offboarding and mail migration planning; MFA, mail security and access policies as supported by the chosen provider; Mail flow, domain authentication and support reporting.
+Exclusions: Provider subscriptions, transactional email usage, third-party backup and licensing fees are not included unless agreed. We do not imply an official partner status.
+Delivery: Remote administration across India with securely delegated access and agreed support scope.
+
+### Cloud & Hybrid IT
+Cloud adoption should improve flexibility without creating unnecessary cost or uncontrolled access. We assess applications, design a cloud or hybrid environment and support operations with suitable monitoring, governance and security.
+Scope: Cloud readiness and workload assessment; Network, identity and landing-zone design; Migration planning and implementation; Monitoring, backup and cost review; Operational handover and managed support options.
+Exclusions: Cloud usage charges, third-party licences and large migrations are itemised separately.
+Delivery: Remote-first design and operation with approved access; onsite discovery as needed.
+
+### Identity & Access
+Identity is the control point for business applications, cloud services and privileged administration. We help businesses define access responsibly, improve lifecycle management and reduce unnecessary privileges.
+Scope: Identity and privilege review; AD DS and Entra ID design and administration; MFA and access policy configuration; Onboarding, offboarding and access reviews; Endpoint governance and documented changes.
+Exclusions: Advanced identity and endpoint features depend on licence entitlement and customer approval. Compliance certification is not included.
+Delivery: Remote privileged administration with least-privilege and change approval.
+
+### Backup & Recovery
+Backup is valuable only when important data can be restored in a business-relevant timeframe. We identify critical systems, plan backup retention and separation, and help validate recovery through agreed restore tests.
+Scope: Critical asset and data inventory; Backup architecture and retention design; Backup monitoring and failure review; Restore validation and recovery documentation; Disaster recovery priorities and testing plan.
+Exclusions: Storage, hardware, backup licences, offsite connectivity and disaster recovery activation are separately scoped.
+Delivery: Remote monitoring and operational reviews plus project-based onsite installation.
+
+### AI & Automation
+Automation works best when it removes repetitive work while preserving accountability and accurate information. We help map processes, select appropriate tools and design workflows with human review where necessary.
+Scope: Workflow and use-case assessment; Automation design and staged testing; Knowledge-base and helpdesk integration; Notification and approval workflows; Monitoring, permissions and exception handling.
+Exclusions: Model, hosting and third-party usage fees are separate. AI output is not guaranteed correct and sensitive data must be controlled.
+Delivery: Remote discovery, proof of concept and deployment in the customer-approved environment.
+
+### Web & Digital
+A business website should communicate what you offer, build trust and convert relevant visitors into enquiries. We design websites around customer tasks, maintainable content, performance and a responsible technical SEO foundation.
+Scope: Business requirements and content planning; Responsive website and landing page development; Technical and on-page SEO foundation; Enquiry and analytics integration; Deployment, training and maintenance options.
+Exclusions: Domain, hosting, paid advertising, third-party services and ongoing content production are separate unless agreed. Rankings are not guaranteed.
+Delivery: Remote discovery and development; local consultation by arrangement.
+
+### IT Audit & Compliance
+IT audit and compliance readiness support for Jodhpur businesses, delivered by Tech and Support. Scope can include inventory, infrastructure and network configuration, identity and access, endpoint security, email, backup, operational documentation, and evidence against agreed controls. Deliverables can include risk-prioritised findings and remediation recommendations. This is advisory readiness support, not accredited certification, legal advice or a guarantee of compliance. Intrusive testing and remediation require separate written scope.
+
+## Business IT planning tools
+The Insights page includes an IT AMC scope calculator with 19 inventory counts, platform, service and support preferences, and a 33-control readiness and security checklist. The calculator prepares a tailored quotation request; it does not quote a price or guarantee scope. Checklist print/PDF includes Tech and Support branding, contact details and Reviewed / Not Reviewed boxes; it is a planning tool, not a compliance certification.
+https://bestitservices.in/insights
+
+## Practical business IT planning
+An annual IT maintenance contract defines covered assets, maintenance cadence, support hours, escalation and exclusions. Managed IT can add ongoing ticket ownership, monitoring and reporting under an agreed scope. For branch connectivity, assess internet capacity, VLAN segmentation, business Wi-Fi, firewall policies and VPN requirements. For backup, define recovery point and recovery time objectives and validate restores. See the indexable service pages https://bestitservices.in/it-amc, https://bestitservices.in/managed-it-support, https://bestitservices.in/network-security and https://bestitservices.in/backup-recovery; prepare inventory with https://bestitservices.in/insights#calculator.
+
+## Direct answers for Jodhpur businesses
+
+### What IT services do you provide?
+Best IT Services helps Jodhpur businesses with IT AMC, managed IT helpdesk, servers and storage, LAN/WAN and firewalls, cybersecurity, business email, cloud, backup and automation. Tech and Support delivers the agreed service scope.
+
+### Do you provide onsite support in Jodhpur?
+Yes. Our base is Adarsh Nagar, Jodhpur, Rajasthan 342005. We arrange onsite IT support for offices, industrial units and other businesses in Jodhpur, including Basni and Boranada, subject to service scope and availability.
+
+### Can you support businesses across Rajasthan or India?
+Yes. Jodhpur is our primary onsite service market. Remote helpdesk, cloud, email and managed IT support can be provided across Rajasthan and India; onsite projects outside Jodhpur are arranged separately.
+
+### How do I request a quotation?
+Use the Contact page or call +91 97722 22016. Share your company, location, user and device counts, servers, networks and required support. The IT AMC calculator on Insights helps prepare the requirement for a written proposal.
+
+### Is the initial IT assessment free?
+Yes. The free initial consultation covers your business needs, IT risks and preliminary support requirements. Detailed onsite surveys, technical audits, vulnerability testing and written reports may be quoted separately.
+
+### Who provides the service and invoice?
+Best IT Services is owned and managed by Tech and Support. Tech and Support handles technical delivery, enquiries, contracts and invoices under the agreed proposal.
+
+### Can you estimate pricing from our requirements?
+Yes. Complete the IT AMC requirements calculator or submit an enquiry with your asset counts and support preferences. The team will review your estate and provide a written scope and quotation; the calculator itself does not quote a price.
+
+### Does this site provide live chat?
+The website provides a guided enquiry assistant, not live human chat. Submit your name, business contact details and enquiry for follow-up by Tech and Support, or call during Monday–Saturday, 9 AM–6 PM IST.
+
+### What affects an IT AMC quotation?
+IT AMC cost depends on users, endpoints, servers, network devices, office locations, preventive maintenance, visit frequency, security and backup coverage, and agreed service hours. Hardware, licensing and major projects are quoted separately unless included.
+
+### Can you support businesses across different industries?
+Yes. We support Jodhpur-area manufacturing, handicraft and export businesses, healthcare, education, hotels, retail, offices and growing enterprises. We agree each scope based on systems, risks and operational needs.
+
+## Website roles
+BestITServices.in is the Jodhpur-focused customer acquisition, service discovery, consultation and quotation site. https://www.techandsupport.com/ is the parent corporate website for technical delivery and broader capabilities. The same business contact details apply.

@@ -1,0 +1,16 @@
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+node_modules/
+*.zip
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.bak
+*.log
+*.sql
+*.sqlite*

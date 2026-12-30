@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "include": [
+    "/api",
+    "/api/*",
+    "/_worker.js",
+    "/_routes.json",
+    "/_headers",
+    "/_redirects",
+    "/wrangler*",
+    "/.*",
+    "/*.map",
+    "/node_modules/*",
+    "/package.json",
+    "/package-lock.json"
+  ],
+  "exclude": []
+}
